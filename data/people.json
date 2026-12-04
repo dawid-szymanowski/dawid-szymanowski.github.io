@@ -328,6 +328,13 @@
   "given": "Joshua H. F. L.",
   "key": "davies"
  },
+ "Artur P. Deditius": {
+  "slug": "artur-p-deditius",
+  "short": "Deditius A.P.",
+  "family": "Deditius",
+  "given": "Artur P.",
+  "key": "deditius"
+ },
  "Gabriella Demarchi": {
   "slug": "gabriella-demarchi",
   "short": "Demarchi G.",
@@ -348,6 +355,13 @@
   "family": "Dohmen",
   "given": "R.",
   "key": "dohmen"
+ },
+ "Luc S. Doucet": {
+  "slug": "luc-s-doucet",
+  "short": "Doucet L.S.",
+  "family": "Doucet",
+  "given": "Luc S.",
+  "key": "doucet"
  },
  "Rita Economos": {
   "slug": "rita-economos",
@@ -418,6 +432,13 @@
   "family": "Forni",
   "given": "Francesca",
   "key": "forni"
+ },
+ "Denis Fougerouse": {
+  "slug": "denis-fougerouse",
+  "short": "Fougerouse D.",
+  "family": "Fougerouse",
+  "given": "Denis",
+  "key": "fougerouse"
  },
  "Andre Fourie": {
   "slug": "andre-fourie",
@@ -699,6 +720,20 @@
   "given": "Sean T.",
   "key": "kinney"
  },
+ "Peter D. Kinny": {
+  "slug": "peter-d-kinny",
+  "short": "Kinny P.D.",
+  "family": "Kinny",
+  "given": "Peter D.",
+  "key": "kinny"
+ },
+ "Uwe Kirscher": {
+  "slug": "uwe-kirscher",
+  "short": "Kirscher U.",
+  "family": "Kirscher",
+  "given": "Uwe",
+  "key": "kirscher"
+ },
  "Josefine Koefoed": {
   "slug": "josefine-koefoed",
   "short": "Koefoed J.",
@@ -783,18 +818,18 @@
   "given": "Oscar",
   "key": "laurent"
  },
- "Daniel W. J. Lee": {
-  "slug": "daniel-w-j-lee",
-  "short": "Lee D.W.J.",
-  "family": "Lee",
-  "given": "Daniel W. J.",
-  "key": "lee"
- },
  "Hao-Yang Lee": {
   "slug": "hao-yang-lee",
   "short": "Lee H.-Y.",
   "family": "Lee",
   "given": "Hao-Yang",
+  "key": "lee"
+ },
+ "Daniel W. J. Lee": {
+  "slug": "daniel-w-j-lee",
+  "short": "Lee D.W.J.",
+  "family": "Lee",
+  "given": "Daniel W. J.",
   "key": "lee"
  },
  "Marcelo Leppe": {
@@ -993,18 +1028,18 @@
   "given": "T.",
   "key": "muedi"
  },
- "Samuel Müller": {
-  "slug": "samuel-muller",
-  "short": "Müller S.",
-  "family": "Müller",
-  "given": "Samuel",
-  "key": "muller"
- },
  "Inigo A. Müller": {
   "slug": "inigo-a-muller",
   "short": "Müller I.A.",
   "family": "Müller",
   "given": "Inigo A.",
+  "key": "muller"
+ },
+ "Samuel Müller": {
+  "slug": "samuel-muller",
+  "short": "Müller S.",
+  "family": "Müller",
+  "given": "Samuel",
   "key": "muller"
  },
  "Joshua Murray": {
@@ -1083,6 +1118,13 @@
   "family": "O’Connor",
   "given": "Liam",
   "key": "oconnor"
+ },
+ "Hugo K. H. Olierook": {
+  "slug": "hugo-k-h-olierook",
+  "short": "Olierook H.K.H.",
+  "family": "Olierook",
+  "given": "Hugo K. H.",
+  "key": "olierook"
  },
  "Alisson L. Oliveira": {
   "slug": "alisson-l-oliveira",
@@ -1217,6 +1259,13 @@
   "given": "Joakim",
   "key": "reuteler"
  },
+ "Bruno V. Ribeiro": {
+  "slug": "bruno-v-ribeiro",
+  "short": "Ribeiro B.V.",
+  "family": "Ribeiro",
+  "given": "Bruno V.",
+  "key": "ribeiro"
+ },
  "Hamdi Rifai": {
   "slug": "hamdi-rifai",
   "short": "Rifai H.",
@@ -1293,6 +1342,13 @@
   "family": "Samperton",
   "given": "Kyle M.",
   "key": "samperton"
+ },
+ "Anderson M. Santos": {
+  "slug": "anderson-m-santos",
+  "short": "Santos A.M.",
+  "family": "Santos",
+  "given": "Anderson M.",
+  "key": "santos"
  },
  "Katarína Šarinová": {
   "slug": "katarina-sarinova",
@@ -1588,6 +1644,13 @@
   "given": "Pieter",
   "key": "vermeesch"
  },
+ "Arthur O. Vicentini": {
+  "slug": "arthur-o-vicentini",
+  "short": "Vicentini A.O.",
+  "family": "Vicentini",
+  "given": "Arthur O.",
+  "key": "vicentini"
+ },
  "Adrianna L. Virmond": {
   "slug": "adrianna-l-virmond",
   "short": "Virmond A.L.",
@@ -1651,18 +1714,18 @@
   "given": "Fu-Yuan",
   "key": "wu"
  },
- "Chuan Yang": {
-  "slug": "chuan-yang",
-  "short": "Yang C.",
-  "family": "Yang",
-  "given": "Chuan",
-  "key": "yang"
- },
  "Yue-Heng Yang": {
   "slug": "yue-heng-yang",
   "short": "Yang Y.-H.",
   "family": "Yang",
   "given": "Yue-Heng",
+  "key": "yang"
+ },
+ "Chuan Yang": {
+  "slug": "chuan-yang",
+  "short": "Yang C.",
+  "family": "Yang",
+  "given": "Chuan",
   "key": "yang"
  },
  "Qing-Zhu Yin": {
@@ -1679,18 +1742,18 @@
   "given": "Peng",
   "key": "zeng"
  },
- "Zhe J. Zhang": {
-  "slug": "zhe-j-zhang",
-  "short": "Zhang Z.J.",
-  "family": "Zhang",
-  "given": "Zhe J.",
-  "key": "zhang"
- },
  "Junjun Zhang": {
   "slug": "junjun-zhang",
   "short": "Zhang J.",
   "family": "Zhang",
   "given": "Junjun",
+  "key": "zhang"
+ },
+ "Zhe J. Zhang": {
+  "slug": "zhe-j-zhang",
+  "short": "Zhang Z.J.",
+  "family": "Zhang",
+  "given": "Zhe J.",
   "key": "zhang"
  },
  "Lisa Zieman": {

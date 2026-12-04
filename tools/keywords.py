@@ -4,6 +4,7 @@
 VOCAB = ["Zircon", "ID-TIMS", "LA-ICPMS", "Carbonate", "LIP", "Moon", "Earth history", "Reference material", "Magma reservoir", "Large eruption", "Caldera", "Ore deposit", "Pluton", "Analytical methods", "Hf isotopes", "Lithium", "Paleoclimate", "Yellowstone–Snake River Plain", "Pannonian Basin", "Review"]
 
 KEYWORDS = {
+    "paleoproterozoic-breakup-mt-weld-carbonatite": ["ID-TIMS", "Ore deposit", "Earth history"],
     "14-04-ma-hrabovec-tuff-megabed-subaqueous-deposit": ["Zircon", "ID-TIMS", "LA-ICPMS", "Large eruption", "Pannonian Basin"],
     "agespectraanalyst-matlab-based-package-model-zircon-age-distributions": ["Zircon", "ID-TIMS", "Magma reservoir", "Analytical methods"],
     "analytical-strategies-207pb-235u-carbonate-geochronology": ["ID-TIMS", "LA-ICPMS", "Carbonate", "Analytical methods"],
