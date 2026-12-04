@@ -9,8 +9,10 @@ abstract: "Carbonatites host most of the world’s rare earth elements (REE), cr
 links:
   - name: "Publisher's Version"
     url: "https://doi.org/10.1126/sciadv.aeh6184"
-related_papers: ["u-pb-geochronology-malokaroy-series-kazakhstan-constrains-global", "timescales-magmatic-hydrothermal-activity-giant-san-rafael-tin", "waning-saxothuringian-ocean-evidenced-famennian-tephra-bearing-siliceous", "constraining-timescales-mafic-magmatism-central-karoo-large-igneous", "search-missing-half-world-class-copper-resource-chuquicamata"]
+  - name: "PDF"
+    url: "files/paleoproterozoic-breakup-mt-weld-carbonatite.pdf"
+related_papers: ["timescales-magmatic-hydrothermal-activity-giant-san-rafael-tin", "search-missing-half-world-class-copper-resource-chuquicamata", "controls-zircon-age-distributions-volcanic-porphyry-plutonic-rocks", "evaluating-potential-rhyolitic-glass-lithium-source-brine-deposits", "constraining-timescales-mafic-magmatism-central-karoo-large-igneous"]
 research_areas: ["ore"]
 tags: ["carbonatites", "rare earth elements", "baddeleyite", "paleomagnetism", "Australia"]
-keywords: ["ID-TIMS", "Ore deposit", "Earth history"]
+keywords: ["ID-TIMS", "LA-ICPMS", "Ore deposit"]
 ---
