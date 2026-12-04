@@ -123,7 +123,7 @@
   }
   function writeHash(push) {
     var extra = [];
-    if (state.q) extra.push('q=' + encodeURIComponent(state.q));
+    if (state.q.trim()) extra.push('q=' + encodeURIComponent(state.q.trim()));
     if (state.years.length) extra.push('years=' + state.years.join(','));
     if (state.sort !== 'newest') extra.push('sort=' + state.sort);
     if (state.kws.length) extra.push('kw=' + state.kws.map(encodeURIComponent).join(','));
@@ -132,7 +132,7 @@
     if (push) history.pushState(null, '', h); else history.replaceState(null, '', h);
   }
   function syncControls() {
-    q.value = state.q; sort.value = state.sort;
+    if (q.value !== state.q) q.value = state.q; sort.value = state.sort;
     yearBoxes.forEach(function (b) { b.checked = state.years.indexOf(b.value) > -1; });
     kwBoxes.forEach(function (b) { b.checked = state.kws.indexOf(b.value) > -1; });
     list.querySelectorAll('.pub-kw').forEach(function (c) { var on = state.kws.indexOf(c.dataset.kw) > -1; c.classList.toggle('active', on); c.setAttribute('aria-pressed', on ? 'true' : 'false'); });
@@ -163,7 +163,7 @@
   function update(push) { writeHash(push); syncControls(); apply(); }
 
   tabs.forEach(function (btn) { btn.addEventListener('click', function () { state.tab = btn.dataset.tab; update(true); }); });
-  q.addEventListener('input', function () { state.q = q.value.trim(); update(false); });
+  q.addEventListener('input', function () { state.q = q.value; update(false); });   /* keep spaces while typing; terms are split in apply() */
   sort.addEventListener('change', function () { state.sort = sort.value; update(false); });
   yearBoxes.forEach(function (b) { b.addEventListener('change', function () {
     state.years = Array.prototype.filter.call(yearBoxes, function (x) { return x.checked; }).map(function (x) { return x.value; });
